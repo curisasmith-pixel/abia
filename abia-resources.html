@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resources & Downloads — ABIA</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --sand:#E8DFD0;--terracotta:#C0603A;--deep:#1A1612;--ocean:#2B5F75;--gold:#B8933A;--light:#F5F0E8;--mid:#8C7B6B; }
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; background: var(--light); color: var(--deep); }
+nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: var(--deep); padding: 0 2.5rem; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.nav-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+.nav-logo-mark { width: 36px; height: 36px; background: var(--gold); display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-size: 0.85rem; font-weight: 700; color: var(--deep); }
+.nav-logo-text { color: white; font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase; line-height: 1.4; }
+.nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
+.nav-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s; }
+.nav-links a:hover, .nav-links a.active { color: var(--gold); }
+.nav-join { background: var(--gold); color: var(--deep) !important; padding: 0.45rem 1.1rem; font-weight: 600 !important; }
+.page-hero { background: var(--deep); padding: 9rem 2.5rem 4rem; }
+.page-hero-inner { max-width: 1100px; margin: 0 auto; }
+.page-eyebrow { font-size: 0.65rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+.page-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 3.2rem); color: white; }
+section { padding: 5rem 2.5rem; }
+.inner { max-width: 1100px; margin: 0 auto; }
+.section-label { font-size: 0.65rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; }
+.section-title { font-family: 'Playfair Display', serif; font-size: clamp(1.6rem, 2.5vw, 2.2rem); margin-bottom: 1.5rem; }
+.rule { width: 48px; height: 2px; background: var(--gold); margin-bottom: 2.5rem; }
+.btn-gold { background: var(--gold); color: var(--deep); padding: 0.75rem 1.75rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; display: inline-block; }
+.btn-ocean { background: var(--ocean); color: white; padding: 0.75rem 1.75rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; display: inline-block; }
+.cta-band { background: var(--terracotta); padding: 4rem 2.5rem; text-align: center; }
+.cta-band h2 { font-family: 'Playfair Display', serif; font-size: 2rem; color: white; margin-bottom: 1.5rem; }
+.cta-band-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.btn-white { background: white; color: var(--terracotta); padding: 0.85rem 2rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; }
+.btn-ghost-white { border: 1.5px solid white; color: white; padding: 0.85rem 2rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; }
+footer { background: #0f0d0b; padding: 3rem 2.5rem 2rem; }
+.footer-top { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; padding-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.footer-brand p { color: rgba(255,255,255,0.4); font-size: 0.78rem; line-height: 1.65; margin-top: 0.75rem; }
+.footer-col h4 { color: rgba(255,255,255,0.5); font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 1rem; }
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 0.5rem; }
+.footer-col ul li a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; }
+.footer-col ul li a:hover { color: var(--gold); }
+.footer-bottom { max-width: 1100px; margin: 1.5rem auto 0; display: flex; justify-content: space-between; }
+.footer-bottom p { color: rgba(255,255,255,0.25); font-size: 0.72rem; }
+@media(max-width:900px){ .nav-links{display:none;} .footer-top{grid-template-columns:1fr 1fr;} }
+
+.res-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:2.5rem; }
+.res-card { background:white; padding:2rem; border-left:3px solid var(--sand); transition:border-color 0.2s; }
+.res-card:hover { border-left-color:var(--gold); }
+.res-icon { width:40px; height:40px; background:var(--light); display:flex; align-items:center; justify-content:center; margin-bottom:1.25rem; font-family:'Playfair Display',serif; font-size:0.75rem; color:var(--gold); font-weight:700; }
+.res-card h3 { font-family:'Playfair Display',serif; font-size:1rem; margin-bottom:0.5rem; }
+.res-card p { font-size:0.82rem; color:var(--mid); line-height:1.65; margin-bottom:1.25rem; }
+.res-tag { font-size:0.62rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--mid); border:1px solid var(--sand); padding:0.2rem 0.6rem; display:inline-block; }
+.btn-dl { display:inline-block; background:var(--deep); color:white; padding:0.6rem 1.25rem; font-size:0.75rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; text-decoration:none; margin-top:1rem; }
+.ext-list { margin-top:2rem; display:flex; flex-direction:column; gap:0.75rem; }
+.ext-item { background:white; display:flex; align-items:center; justify-content:space-between; padding:1.25rem 1.5rem; }
+.ext-item-left h4 { font-family:'Playfair Display',serif; font-size:0.95rem; margin-bottom:0.25rem; }
+.ext-item-left p { font-size:0.78rem; color:var(--mid); }
+.ext-link { font-size:0.72rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--ocean); text-decoration:none; flex-shrink:0; }
+@media(max-width:900px){ .res-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<nav>
+  <a href="abia.html" class="nav-logo">
+    <div class="nav-logo-mark">ABIA</div>
+    <span class="nav-logo-text">Antigua &amp; Barbuda<br>Institute of Architects</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="abia.html">Home</a></li>
+    <li><a href="abia-events.html">Events &amp; News</a></li>
+    <li><a href="abia-directory.html">Directory</a></li>
+    <li><a href="abia-cpd.html">CPD</a></li>
+    <li><a href="abia-heritage.html">Heritage</a></li>
+    <li><a href="abia-resources.html" class="active">Resources</a></li>
+    <li><a href="abia-contact.html" class="nav-join">Join / Contact</a></li>
+  </ul>
+</nav>
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-eyebrow">ABIA</div>
+    <h1>Resources & Downloads</h1>
+  </div>
+</div>
+<section style="background:white;">
+  <div class="inner">
+    <div class="section-label">Member Documents</div>
+    <div class="section-title">Forms, Guides & Templates</div>
+    <div class="rule"></div>
+    <div class="res-grid">
+      <div class="res-card">
+        <div class="res-icon">PDF</div>
+        <h3>CPD Log Template</h3>
+        <p>The official ABIA template for recording and submitting your annual CPD points. Required format for all submissions.</p>
+        <span class="res-tag">CPD</span>
+        <br><a href="#" class="btn-dl">Download</a>
+      </div>
+      <div class="res-card">
+        <div class="res-icon">DOC</div>
+        <h3>CPD Activity Guide</h3>
+        <p>A comprehensive guide to approved CPD activities, point values, and how to document evidence for each category.</p>
+        <span class="res-tag">CPD</span>
+        <br><a href="#" class="btn-dl">Download</a>
+      </div>
+      <div class="res-card">
+        <div class="res-icon">PDF</div>
+        <h3>Membership Application Form</h3>
+        <p>Application form for Full Membership (Licensed Architect) or Associate Membership (Graduate/Intern Architect).</p>
+        <span class="res-tag">Membership</span>
+        <br><a href="abia-contact.html" class="btn-dl">Apply Online</a>
+      </div>
+      <div class="res-card">
+        <div class="res-icon">DOC</div>
+        <h3>Code of Professional Conduct</h3>
+        <p>The ABIA Code of Professional Conduct governing the ethical obligations of all practising members.</p>
+        <span class="res-tag">Ethics</span>
+        <br><a href="#" class="btn-dl">Download</a>
+      </div>
+      <div class="res-card">
+        <div class="res-icon">PDF</div>
+        <h3>Architects Act — Antigua & Barbuda</h3>
+        <p>The national legislation governing the registration and practice of architects in Antigua and Barbuda.</p>
+        <span class="res-tag">Legislation</span>
+        <br><a href="#" class="btn-dl">Download</a>
+      </div>
+      <div class="res-card">
+        <div class="res-icon">DOC</div>
+        <h3>Client Brief Template</h3>
+        <p>A standard client brief template to assist members in capturing project requirements at the outset of an architectural commission.</p>
+        <span class="res-tag">Practice</span>
+        <br><a href="#" class="btn-dl">Download</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="background:var(--light);">
+  <div class="inner">
+    <div class="section-label">External Links</div>
+    <div class="section-title">Useful External Resources</div>
+    <div class="rule"></div>
+    <div class="ext-list">
+      <div class="ext-item">
+        <div class="ext-item-left"><h4>Commonwealth Association of Architects (CAA)</h4><p>The international body representing architects across the Commonwealth.</p></div>
+        <a href="https://www.comarchitect.org" class="ext-link" target="_blank">Visit →</a>
+      </div>
+      <div class="ext-item">
+        <div class="ext-item-left"><h4>Caribbean Association of National Institutes of Architects (CANIA)</h4><p>Regional body for national architecture institutes across the Caribbean.</p></div>
+        <a href="#" class="ext-link">Visit →</a>
+      </div>
+      <div class="ext-item">
+        <div class="ext-item-left"><h4>American Institute of Architects (AIA)</h4><p>The leading professional association for licensed architects in the United States.</p></div>
+        <a href="https://www.aia.org" class="ext-link" target="_blank">Visit →</a>
+      </div>
+      <div class="ext-item">
+        <div class="ext-item-left"><h4>Royal Institute of British Architects (RIBA)</h4><p>The professional body for architects in the United Kingdom and internationally.</p></div>
+        <a href="https://www.architecture.com" class="ext-link" target="_blank">Visit →</a>
+      </div>
+      <div class="ext-item">
+        <div class="ext-item-left"><h4>Antigua & Barbuda Physical Planning Division</h4><p>Government planning authority for development approvals in Antigua and Barbuda.</p></div>
+        <a href="#" class="ext-link">Visit →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cta-band">
+  <h2>Can't find what you need?</h2>
+  <div class="cta-band-btns">
+    <a href="abia-contact.html" class="btn-white">Contact the Secretariat</a>
+  </div>
+</section>
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-logo-mark" style="width:36px;height:36px;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:0.85rem;font-weight:700;color:var(--deep);margin-bottom:0.75rem;">ABIA</div>
+      <p>The professional body for architects in Antigua &amp; Barbuda.</p>
+    </div>
+    <div class="footer-col"><h4>Organisation</h4><ul><li><a href="abia.html">Home</a></li><li><a href="abia-directory.html">Directory</a></li></ul></div>
+    <div class="footer-col"><h4>CPD &amp; Resources</h4><ul><li><a href="abia-cpd.html">CPD Programme</a></li><li><a href="abia-resources.html">Downloads</a></li><li><a href="abia-heritage.html">Heritage</a></li></ul></div>
+    <div class="footer-col"><h4>Connect</h4><ul><li><a href="abia-events.html">Events</a></li><li><a href="abia-contact.html">Contact</a></li><li><a href="abia-contact.html">Join ABIA</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Antigua &amp; Barbuda Institute of Architects. All rights reserved.</p>
+    <p>info@abia.ag</p>
+  </div>
+</footer>
+</body>
+</html>
